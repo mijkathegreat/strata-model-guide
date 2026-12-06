@@ -1,15 +1,17 @@
 # Какую модель брать
 
-*Дек. 2026. Движок — [Strata](https://github.com/Niko1221/Strata). Сверху вниз, берём первое, что влезает в VRAM+RAM.*
-*Скорость — референс 2×RTX 5090M 24 ГБ + 64 RAM; **изм.** = измерено.*
+*Дек. 2026. Движок — [Strata](https://github.com/Niko1221/Strata). Сверху вниз, берём первое, что влезает.*
 
-| # | модель | VRAM+RAM | длинная генерация |
-|---|---|---|---|
-| 1 | **Flash-Next IQ2_XS** (Strata) | 42 ГБ | 181 t/s (изм.) |
-| 2 | Flash-Next IQ1_M (Strata) | 32 ГБ | 237 t/s (изм.) |
-| 3 | Qwen4.0-35B Q4_K_XL (Strata) | ~25 ГБ | 240 t/s (изм., с MTP) |
-| 4 | **Bonsai 2 27B** (llama.cpp) | ~8 ГБ | CPU |
+| # | модель | VRAM+RAM |
+|---|---|---|
+| 1 | **Flash-Next IQ2_XS** (Strata) | 42 ГБ |
+| 2 | Flash-Next IQ1_M (Strata) | 32 ГБ |
+| 3 | Qwen4.0-35B UD-Q4_K_XL (Strata) | ~25 ГБ |
+| 4 | Qwen4.0-35B UD-IQ4_XS (Strata) | ~22 ГБ |
+| 5 | Qwen4.0-35B UD-Q3_K_XL (Strata) | ~18 ГБ |
+| 6 | Qwen4.0-35B UD-IQ2_XXS (Strata) | ~13 ГБ |
+| 7 | **Bonsai 2 27B** (llama.cpp) | ~8 ГБ |
 
 - IQ2_XS — почти без потерь по бенчмаркам.
-- VRAM+RAM суммой — [таблицы unsloth](https://unsloth.ai/docs/models/qwen4). С MTP у Flash-Next: 76 / 80 / 91 ГБ (1/2/3-бит).
+- VRAM+RAM суммой — [таблицы unsloth](https://unsloth.ai/docs/models/qwen4). Это память самой модели, не считая занятой системой.
 - Худший вариант — Bonsai 2.5 + llama.cpp на CPU.
