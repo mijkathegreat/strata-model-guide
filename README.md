@@ -10,7 +10,7 @@
 |---|---|---|---|
 | 1 | **Flash-Next IQ2_XS** (Strata) | 42 ГБ | почти без потерь относительно полной модели |
 | 2 | Flash-Next IQ1_M (Strata) | 32 ГБ | |
-| 3 | Qwen4.0-35B UD-Q4_K_XL (Strata) | ~25 ГБ | |
+| 3 | Qwen4.0-35B UD-Q4_K_XL (Strata) | ~25 ГБ | почти без потерь относительно полной модели |
 | 4 | Qwen4.0-35B UD-Q3_K_XL (Strata) | ~18 ГБ | |
 | 5 | Qwen4.0-35B UD-IQ2_XXS (Strata) | ~13 ГБ | |
 | 6 | **Bonsai 2.5 27B** (llama.cpp) | ~8 ГБ | худший вариант |
